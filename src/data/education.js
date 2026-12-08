@@ -1,0 +1,32 @@
+export const EDUCATION = [
+  {
+    id: 'ksr-cse',
+    period: 'Present · Third Year',
+    institution: 'K.S.R. College of Engineering',
+    program: 'B.E. Computer Science Engineering',
+    detail: 'Third Year Undergraduate',
+    metric: 'Ongoing',
+    location: 'Tiruchengode, Tamil Nadu',
+    accent: 'cyan',
+  },
+  {
+    id: 'nvbm-12',
+    period: 'Higher Secondary (12th Standard)',
+    institution: 'Nyruthi Vidhya Bhavan Matric Higher Secondary School',
+    program: 'Higher Secondary Certificate (HSC)',
+    detail: 'Senior Secondary Education',
+    metric: '80.83%',
+    location: 'Tiruppur, Tamil Nadu',
+    accent: 'violet',
+  },
+  {
+    id: 'nvbm-10',
+    period: 'Secondary (10th Standard)',
+    institution: 'Nyruthi Vidhya Bhavan Matric Higher Secondary School',
+    program: 'Secondary School Leaving Certificate (SSLC)',
+    detail: 'Secondary Education',
+    metric: '94.6%',
+    location: 'Tiruppur, Tamil Nadu',
+    accent: 'blue',
+  },
+];

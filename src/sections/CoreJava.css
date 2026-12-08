@@ -1,0 +1,159 @@
+.java__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 3.5vw, 2.75rem);
+  align-items: stretch;
+}
+
+@media (max-width: 920px) {
+  .java__layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.java__pillars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 580px) {
+  .java__pillars {
+    grid-template-columns: 1fr;
+  }
+}
+
+.java__pillar-btn {
+  text-align: left;
+  padding: 1.25rem;
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  transition:
+    border-color 0.3s ease,
+    transform 0.3s var(--ease-out-expo),
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.java__pillar-btn:hover {
+  transform: translateY(-3px);
+  border-color: rgba(34, 211, 238, 0.42);
+}
+
+.java__pillar-btn.is-selected {
+  border-color: rgba(34, 211, 238, 0.72);
+  background: linear-gradient(
+    145deg,
+    rgba(34, 211, 238, 0.14),
+    rgba(139, 92, 246, 0.16)
+  );
+  box-shadow: 0 16px 40px rgba(34, 211, 238, 0.14);
+}
+
+.java__pillar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.java__pillar-tag {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  color: var(--accent-cyan);
+}
+
+.java__pillar-icon {
+  color: var(--text-muted);
+}
+
+.java__pillar-btn.is-selected .java__pillar-icon {
+  color: var(--accent-cyan);
+}
+
+.java__pillar-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.java__pillar-desc {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.java__inspector {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.java__inspector-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.95rem 1.25rem;
+  border-bottom: 1px solid rgba(165, 180, 252, 0.12);
+  background: rgba(7, 9, 18, 0.65);
+}
+
+.java__dots {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.java__dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(165, 180, 252, 0.28);
+}
+
+.java__dots span:first-child {
+  background: rgba(244, 63, 94, 0.7);
+}
+
+.java__dots span:nth-child(2) {
+  background: rgba(250, 204, 21, 0.7);
+}
+
+.java__dots span:last-child {
+  background: rgba(34, 211, 238, 0.8);
+}
+
+.java__filename {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.java__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: #c4b5fd;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  background: rgba(139, 92, 246, 0.18);
+  border: 1px solid rgba(139, 92, 246, 0.35);
+}
+
+.java__code {
+  padding: 1.45rem;
+  font-family: var(--font-mono);
+  font-size: clamp(0.78rem, 1vw, 0.88rem);
+  line-height: 1.72;
+  color: #dbeafe;
+  overflow-x: auto;
+  flex: 1;
+}

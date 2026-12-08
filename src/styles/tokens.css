@@ -1,0 +1,49 @@
+:root {
+  /* Core Obsidian Palette */
+  --bg-primary: #04040a;
+  --bg-secondary: #080a14;
+  --bg-elevated: rgba(13, 16, 30, 0.65);
+  --bg-glass: rgba(16, 20, 38, 0.48);
+  --bg-glass-strong: rgba(14, 17, 32, 0.78);
+
+  /* Accent Lighting */
+  --accent-purple: #8b5cf6;
+  --accent-purple-glow: rgba(139, 92, 246, 0.42);
+  --accent-blue: #3b82f6;
+  --accent-blue-glow: rgba(59, 130, 246, 0.36);
+  --accent-cyan: #22d3ee;
+  --accent-cyan-glow: rgba(34, 211, 238, 0.38);
+  --accent-pink: #ec4899;
+
+  /* Typography */
+  --text-primary: #f4f6ff;
+  --text-secondary: #a5b0cc;
+  --text-muted: #6c7799;
+
+  /* Borders */
+  --border-subtle: rgba(165, 180, 252, 0.12);
+  --border-glow: rgba(34, 211, 238, 0.35);
+
+  /* Fonts */
+  --font-display: 'Syne', sans-serif;
+  --font-sans: 'Instrument Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Live Cursor Vars (updated at 60fps via rAF) */
+  --cursor-x: 50vw;
+  --cursor-y: 40vh;
+  --cursor-nx: 0;
+  --cursor-ny: 0;
+
+  /* Layout */
+  --nav-height: 78px;
+  --container-max: 1240px;
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-full: 9999px;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}

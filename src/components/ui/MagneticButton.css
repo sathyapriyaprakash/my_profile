@@ -1,0 +1,90 @@
+.magnetic-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.9rem 1.65rem;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  overflow: hidden;
+  transition:
+    transform 0.35s var(--ease-out-expo),
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
+  will-change: transform;
+}
+
+.magnetic-btn__glow {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(255, 255, 255, 0.25),
+    transparent 65%
+  );
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.magnetic-btn:hover .magnetic-btn__glow {
+  opacity: 1;
+}
+
+.magnetic-btn__content {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.magnetic-btn--primary {
+  background: linear-gradient(125deg, #7c3aed 0%, #3b82f6 52%, #06b6d4 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow:
+    0 12px 32px rgba(59, 130, 246, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.magnetic-btn--primary:hover {
+  box-shadow:
+    0 16px 42px rgba(34, 211, 238, 0.38),
+    0 0 28px rgba(139, 92, 246, 0.45);
+}
+
+.magnetic-btn--glass {
+  background: rgba(15, 19, 36, 0.62);
+  color: var(--text-primary);
+  border: 1px solid rgba(165, 180, 252, 0.22);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.magnetic-btn--glass:hover {
+  border-color: rgba(34, 211, 238, 0.55);
+  box-shadow: 0 10px 30px rgba(34, 211, 238, 0.16);
+}
+
+.magnetic-btn--icon {
+  padding: 0.78rem;
+  border-radius: 50%;
+  background: rgba(15, 19, 36, 0.65);
+  border: 1px solid rgba(165, 180, 252, 0.2);
+  backdrop-filter: blur(12px);
+}
+
+.magnetic-btn--icon:hover {
+  border-color: rgba(34, 211, 238, 0.65);
+  color: var(--accent-cyan);
+  box-shadow: 0 0 24px rgba(34, 211, 238, 0.28);
+}
+
+.magnetic-btn:active {
+  transform: scale(0.97);
+}
